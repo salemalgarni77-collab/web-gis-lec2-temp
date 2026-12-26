@@ -1,0 +1,50 @@
+{
+  "type": "FeatureCollection",
+  "features": [
+    {
+      "type": "Feature",
+      "properties": {
+        "name": "حي المعيزيلة — نقطة المركز",
+        "priority": "مستقر",
+        "note": "عدّل الإحداثيات إلى موقعك من خرائط قوقل"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          46.812,
+          24.7565
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "name": "نقطة متابعة ميدانية 1 — المعيزيلة",
+        "priority": "متوسط",
+        "note": "مثال تجريبي قابل للتعديل"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          46.8185,
+          24.7602
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "name": "نقطة بلاغ عاجل — المعيزيلة",
+        "priority": "عاجل",
+        "note": "مثال تجريبي قابل للتعديل"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          46.806,
+          24.752
+        ]
+      }
+    }
+  ]
+}
